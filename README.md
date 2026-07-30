@@ -1,6 +1,6 @@
 # Pedasanaganti Vishnu Prabhakar - Personal Portfolio
 
-![Portfolio Showcase](/public/projects/codewise.png)
+![Portfolio Showcase](/public/portfolio-hero.png)
 
 A modern, responsive, and beautifully animated personal portfolio website built with Next.js, Tailwind CSS, and Framer Motion.
 
