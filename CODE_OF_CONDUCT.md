@@ -1,4 +1,4 @@
-# Code of Conduct - Next Portfolio
+# Code of Conduct - Vishnu's Portfolio
 
 ## Our Pledge
 
