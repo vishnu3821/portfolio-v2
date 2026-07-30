@@ -138,6 +138,12 @@ export const testimonials = [
     link: "/certificates/Lingua_skill_certificate.jpg"
   },
   {
+    quote: "Advanced concepts and practical applications in automation technologies.",
+    name: "Advanced Automation Certification",
+    title: "Professional Certification - 2024",
+    link: "/certificates/advanced_automation_certification.pdf"
+  },
+  {
     quote: "Expertise in Large Language Models (LLMs) and Generative AI services on Oracle Cloud Infrastructure.",
     name: "Oracle Generative AI Certified Professional",
     title: "Oracle - 2024",
